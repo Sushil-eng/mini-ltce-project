@@ -1,0 +1,34 @@
+<% layout("/layouts/boilerplate.ejs") %>
+  <body>
+    <h2>Employee Details</h2>
+
+    <br />
+    <ul>
+      <li><b>ID :</b> <%= employee.id %></li>
+      <li><b>First Name :</b> <%= employee.first_name %></li>
+      <li><b>Last Name :</b> <%= employee.last_name %></li>
+      <li><b>Email :</b> <%= employee.email %></li>
+      <li><b>Phone :</b> <%= employee.phone %></li>
+      <li><b>Position :</b> <%= employee.designation %></li>
+      <li><b>Department :</b> <%= employee.department %></li>
+      <li><b>Salary :</b> <%= employee.salary %></li>
+      <li><b>Join Date :</b> <%= employee.join_date %></li>
+      <li><b>Status :</b> <%= employee.status %></li>
+    </ul>
+    <br />
+    <br />
+    <div>
+    <form action="/employees/<%= employee.id %>/edit" method="GET">
+      <button>Edit</button>
+    </form> 
+    </div> &nbsp;&nbsp;
+    <div>
+    <form
+      action="/employees/<%= employee.id %>/delete/?_method=DELETE"
+      method="POST"
+    >
+      <button>Delete</button>
+    </form>
+    </div>
+  </body>
+

@@ -1,0 +1,33 @@
+
+<% layout("/layouts/boilerplate") %>
+
+<body>
+ <div class="container mt-5">
+  <h2 class="text-center mb-4">Employee List</h2>
+  <table class="table table-striped table-hover table-bordered shadow">
+    <thead class="table-primary">
+    <tr>
+      <th>ID </th> 
+      <th>First Name </th>
+      <th>Last Name </th>
+      <th>Position </th>
+      <th>Department </th>
+      <th>Views</th>
+    </tr>
+    <% for(let worker of employees) { %>
+   <tr>
+    <td><%= worker.id %></td>
+    <td><%= worker.first_name %></td>
+    <td><%= worker.last_name %></td>
+    <td><%= worker.designation %></td>
+    <td><%= worker.department %></td>
+    <td>
+    <form action="/employees/<%= worker.id %>" method="GET">
+      <button>Views</button>
+    </form>
+    </td>
+  </td>
+    <% } %>
+   </table>
+  </div>
+</body>
