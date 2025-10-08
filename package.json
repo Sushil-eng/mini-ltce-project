@@ -1,4 +1,7 @@
 {
+"engines": {
+  "node": "24.1.0"
+},
   "name": "mini-project-ltce",
   "version": "1.0.0",
   "description": "",
